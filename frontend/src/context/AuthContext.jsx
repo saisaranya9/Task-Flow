@@ -4,7 +4,7 @@ import axios from 'axios';
 const AuthContext = createContext();
 
 // Default API URL configuration pointing to Flask backend
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://task-flow-eu4s.onrender.com';
 
 export const AuthProvider = ({ children }) => {
   const [token, setToken] = useState(localStorage.getItem('token') || null);
