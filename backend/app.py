@@ -44,6 +44,11 @@ app.register_blueprint(user_bp, url_prefix='/user')
 app.register_blueprint(tasks_bp, url_prefix='/tasks')
 app.register_blueprint(tags_bp, url_prefix='/tags')
 
+@app.route('/')
+def home():
+    return jsonify({
+        "message": "Task Flow Backend Running Successfully"
+    })
 # Error handler for JWT validation failures
 @jwt.unauthorized_loader
 def unauthorized_response(callback):
